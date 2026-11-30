@@ -9,6 +9,7 @@
 * Async entitlement processing feedback loop (MODSCHED-60)
 * Add marker-table-based Kafka tenant filtering for mixed-version deployments (MODSCHED-97)
 * Add DeployConfig.json following ADR-0013 module configuration management (MODSCHED-94)
+* Handle brief connectivity interruptions during Postgres reboots (EUREKA-935)
 
 ---
 
