@@ -48,7 +48,7 @@
     <kafka.version>4.2.0</kafka.version>
 
     <!-- Test dependencies versions -->
-    <awaitility.version>4.3.0</awaitility.version>
+    <awaitility.version>4.4.0</awaitility.version>
 
     <!-- Plugins versions -->
     <maven-clean-plugin.version>3.5.0</maven-clean-plugin.version>
@@ -60,8 +60,8 @@
     <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
     <maven-failsafe-plugin.version>3.6.1</maven-failsafe-plugin.version>
     <maven-release-plugin.version>3.3.1</maven-release-plugin.version>
-    <openapi-generator.version>7.27.0</openapi-generator.version>
-    <build-helper-maven-plugin.version>3.8.0</build-helper-maven-plugin.version>
+    <openapi-generator.version>7.28.0</openapi-generator.version>
+    <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <folio-java-checkstyle.version>1.2.0</folio-java-checkstyle.version>
     <folio-module-descriptor-validator.version>1.0.1</folio-module-descriptor-validator.version>
 
