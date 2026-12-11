@@ -35,7 +35,7 @@
     <folio-spring-support.version>9.0.2</folio-spring-support.version>
     <commons-lang3.version>3.17.0</commons-lang3.version>
     <commons-collections4.version>4.4</commons-collections4.version>
-    <applications-poc-tools.version>3.0.11</applications-poc-tools.version>
+    <applications-poc-tools.version>3.0.10</applications-poc-tools.version>
     <aws.version>2.38.2</aws.version>
     <vault.version>5.1.0</vault.version>
     <cron-utils.version>9.1.7</cron-utils.version>
@@ -87,6 +87,13 @@
 
   <dependencyManagement>
     <dependencies>
+      <dependency>
+        <groupId>org.testcontainers</groupId>
+        <artifactId>testcontainers-bom</artifactId>
+        <version>${testcontainer.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
       <dependency>
         <groupId>org.folio</groupId>
         <artifactId>applications-poc-tools</artifactId>
@@ -283,12 +290,14 @@
     <dependency>
       <groupId>org.testcontainers</groupId>
       <artifactId>testcontainers</artifactId>
+      <version>${testcontainer.version}</version>
       <scope>test</scope>
     </dependency>
 
     <dependency>
       <groupId>org.testcontainers</groupId>
       <artifactId>postgresql</artifactId>
+      <version>${testcontainer.version}</version>
       <scope>test</scope>
     </dependency>
 
