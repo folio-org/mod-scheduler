@@ -46,6 +46,7 @@
     <!-- Test dependencies versions -->
     <mockito.version>5.20.0</mockito.version>
     <awaitility.version>4.3.0</awaitility.version>
+    <testcontainer.version>1.21.4</testcontainer.version>
 
     <!-- Plugins versions -->
     <maven-clean-plugin.version>3.4.1</maven-clean-plugin.version>
